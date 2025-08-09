@@ -1,0 +1,16 @@
+{
+  "name": "test_sql",
+  "version": "1.0.0",
+  "description": "Proyecto de conexión a MySQL para base de datos clinica",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Betlienski Carolina ",
+  "license": "ISC",
+  "dependencies": {
+    "mysql2": "^3.14.3"
+  },
+  "keywords": []
+}
